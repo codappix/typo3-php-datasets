@@ -23,6 +23,8 @@ declare(strict_types=1);
 
 namespace Codappix\Typo3PhpDatasets;
 
+use DateTimeInterface;
+
 /**
  * @api
  */
@@ -30,7 +32,7 @@ class PhpDataSet
 {
     /**
      * @api
-     * @param array<string, array<string, string>[]> $dataSet
+     * @param array<string, array<int|string, array<int|string, DateTimeInterface|int|string|null>>> $dataSet
      */
     public function import(array $dataSet): void
     {

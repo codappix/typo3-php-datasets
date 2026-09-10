@@ -23,6 +23,7 @@ declare(strict_types=1);
 
 namespace Codappix\Typo3PhpDatasets;
 
+use DateTimeInterface;
 use TYPO3\CMS\Core\Database\Connection as Typo3Connection;
 
 /**
@@ -36,7 +37,7 @@ final readonly class Connection
     }
 
     /**
-     * @param string[] $record
+     * @param array<DateTimeInterface|int|string|null> $record
      */
     public function insert(string $tableName, array $record): void
     {

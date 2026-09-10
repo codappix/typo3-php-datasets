@@ -1,5 +1,11 @@
 # Changelog
 
+## v2.1.2 - 2026-09-10
+
+### Fixed
+
+- Missing supported variable types in type hint.
+
 ## v2.1.1 - 2026-06-09
 
 ### Fixed
